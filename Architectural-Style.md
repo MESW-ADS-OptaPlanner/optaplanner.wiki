@@ -1,1 +1,23 @@
-TBD
+# Estilo Arquitetural
+
+O principal estilo arquitectural no qual esta aplicação se enquadra é "Pipes and Filters". A melhor forma de justificar é refutando o porquê de não terem sido escolhidos os outros estilos existentes.
+
+# Refutando outros estilos
+
+## Data-Centered
+
+Começando pelas arquiteturas denominadas por "Data-Centered". Este tipo de estilo pressupõe que os dados são armazenados para depois serem usados mais tarde, no **_OptaPlanner_** esse armazenamento ocorre em _runtime_ sendo depois descartado.
+
+## Call and Return
+
+O **_OptaPlanner_** processa dados retorno um _output_, internamente pode ser considerado _Object Oriented_ porque foi desenvolvido em JAVA. Ou seja, devido à um limitação tecnológica.
+_**Main Program/Subroutines**_ não é só existe um rotina principal que é a resolução do problema escolhido.
+**_Layer_** não é, devido ao simples facto de não ter modelo nem base de dados. Logo tem apenas um layer, que é constituído pelas heurísticas e pelos parsers.
+
+## Independent Components
+
+Neste grupos de estilos pode se enquadrar em _**Event System**_ apenas devido ao facto de possuir um interface UI, que funciona baseada em eventos, mais uma vez não é esse o objetivo principal da aplicação.
+
+## Virtual Machines
+
+Neste grupo existem _**Rule-Based System**_ e _**Interperter**_. Rule Base System não é, porque não é um sistema baseado em regras. _**Interpeter**_ pode ser considerado, para isso vamos ver 
