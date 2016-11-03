@@ -20,4 +20,7 @@ Neste grupos de estilos pode se enquadrar em _**Event System**_ apenas devido ao
 
 ## Virtual Machines
 
-Neste grupo existem _**Rule-Based System**_ e _**Interperter**_. Rule Base System não é, porque não é um sistema baseado em regras. _**Interpeter**_ pode ser considerado, para isso vamos ver 
+Neste grupo existem _**Rule-Based System**_ e _**Interperter**_. Rule Base System não é, porque não é um sistema baseado em regras. _**Interpeter**_ pode ser considerado, para isso interpretar a seguinte imagem.
+
+![Interpeter](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Interpeter.png) 
+
