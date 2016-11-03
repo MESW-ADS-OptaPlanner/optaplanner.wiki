@@ -24,3 +24,15 @@ Neste grupo existem _**Rule-Based System**_ e _**Interperter**_. Rule Base Syste
 
 ![Interpeter](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Interpeter.png) 
 
+TBD - Dúvidas
+
+## Data Flow
+
+Sem dúvida este é grupo de estilos no qual se enquadra melhor, existe um input que é processado gerando um output. Input é problema o output é o solução.
+Aqui pode ser considerado _**Batch Sequential**_ ou _**Pipes and Filters**_. Batch Sequential não pode ser, porque o software permite ser interrompido gerando um output (menos valioso) e também precisa de testar as várias heurísticas logo necessita de voltar atrás para tentar encontrar o melhor resultado. Concluindo, é o estilo é **_Pipes and Filters_**.
+
+# Outros Sub-Estilos
+* Object-Oriented (limitação tecnológica JAVA)
+* Repository (em _run-time_)
+* Event System (presença de uma interface gráfica)
+* Interpeter (sendo esta mais notória, podendo até ser confundida com o estilo principal)
