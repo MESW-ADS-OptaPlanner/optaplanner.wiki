@@ -1,7 +1,13 @@
 #Architectural Patterns
 The following architectural patterns were considered and analysed:
-multi-tier, inversion of control, soa, client-server, mvc, mvp, mvvm, cloud computing.
+
 _____________________________________________________
+SOA,
+Client-server,
+Mvc,
+Mvp, 
+Mvvm, 
+Cloud computing,
 Front controller,
 Interceptor,
 MVC ,
