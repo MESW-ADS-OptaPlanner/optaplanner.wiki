@@ -4,9 +4,8 @@ The following architectural patterns were considered and analysed:
 _____________________________________________________
 SOA,
 Client-server,
-Mvc,
-Mvp, 
-Mvvm, 
+MVP, 
+MVVM, 
 Cloud computing,
 Front controller,
 Interceptor,
