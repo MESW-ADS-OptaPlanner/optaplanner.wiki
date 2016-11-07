@@ -46,6 +46,8 @@ First, the OptaPlanner consists in a framework from which the user uses it to so
 Second, the user must define the problem by creating the domain model using the OptaPlanner annotations, and to define in a method the score of a solution.
 Though it seems the user is in control of the program and the its instructions, it is the OptaPlanner that is ultimately in control of the execution flow - the user olny uses the framework the way the program demands.
 
+See more in [IoC in OptaPlanner](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/OptaPlanner%20-%20IoC%20Proofs.pptx) .
+
 #Naked Object#
 ##Description##
 
