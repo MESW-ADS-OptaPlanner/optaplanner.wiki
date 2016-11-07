@@ -1,39 +1,37 @@
-# Estilo Arquitetural
+# Architectural Style
 
-O principal estilo arquitectural no qual esta aplicação se enquadra é "Pipes and Filters". A melhor forma de justificar é refutando o porquê de não terem sido escolhidos os outros estilos existentes.
+The architectural style that better describe this application is **Pipes and Filters**. The best way to justify our choice is to refute some of other options.
 
-# Refutando outros estilos
+# Refuting other styles
 
-## Data-Centered
+### Data-Centered
 
-Começando pelas arquiteturas denominadas por "Data-Centered". Este tipo de estilo pressupõe que os dados são armazenados para depois serem usados mais tarde, no **_OptaPlanner_** esse armazenamento ocorre em _runtime_ sendo depois descartado.
+In **Data-Center** or **Shared Memory** styles we can distinguish two types: **Repository** and **Blackboard**. In each one, the application stores the data and the data itself is the most important component in this architectural styles. In **_OptaPlanner_** there is saved memory but is deleted after each iteration.
 
-## Call and Return
+### Call and Return
 
-O **_OptaPlanner_** processa dados retorno um _output_, internamente pode ser considerado _Object Oriented_ porque foi desenvolvido em JAVA. Ou seja, devido à um limitação tecnológica.
-_**Main Program/Subroutines**_ não é só existe um rotina principal que é a resolução do problema escolhido.
-**_Layer_** não é, devido ao simples facto de não ter modelo nem base de dados. Logo tem apenas um layer, que é constituído pelas heurísticas e pelos parsers.
+The **_OptaPlanner** process data and returns the output, it can be considered call and return in a high level but internally the process has no main program but several stages and can pass the same stage several times. For the same reason, cannot be considered **Main Program/Subroutines**. The different layers of application can or not be connected to other layers but is not a well-formed structure like the **Layer** implies. (Tirei aqui a parte da base de dados. Pq existem N-tiers sem base de dados.)
 
-## Independent Components
+### Independent Components
 
-Neste grupos de estilos pode se enquadrar em _**Event System**_ apenas devido ao facto de possuir um interface UI, que funciona baseada em eventos, mais uma vez não é esse o objetivo principal da aplicação.
+In this group, we can detect an **Event System** only because there is an UI interface that usually is an Event System but that is not the main purpose of the program.
 
-## Virtual Machines
+### Virtual Machines
 
-Neste grupo existem _**Rule-Based System**_ e _**Interperter**_. Rule Base System não é, porque não é um sistema baseado em regras. _**Interpeter**_ pode ser considerado, para isso interpretar a seguinte imagem.
+In this group, there are two styles **Rule-Based System** and **Interpreter**. This app it is not a **Rule-based system** because is not driven by rules. An **Interpreter** can be considered.
 
 ![Interpeter](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Interpeter.png) 
 
-Os inputs correspondem às configurações sobre o algoritmo. A "Data" corresponde a cada score do sistema. O programa a ser interpretado corresponde ao ficheiro XML ou JSON que contem os dados do problema a ser resolvido. O "Internal state" está responsavel por indicar quando é que um melhor "score" ´w atingido. E o "Interpretaton Engine" é que faz os calculos do Score. Os parametros de entrada do novo score são os resultados do antigo score.
+There are some analogies between the interpreter and our application.
+The input is the configuration set of the algorithm.
+The output is the best score that the application achieved
+The Data correspond to each score that is being fitted to the best solution.
+The program being input is the XML or JSON files that are the data to the problem to be solved.
+The internal state is the part of the application that detects if the best solution was achieved.
+And the interpretation engine is the algorithm responsible to find the best solution where the inputs are the last solution.
 
+Although there are some similarities between the components and the data-flow, the main purpose of the **interpreter** is to provide a processed data from an unprocessed data in runtime. Although internally, this application does that, is not the correct assume that the application is accessing and processing raw data and displaying processed. The application pick raw data and through several stages add information to data and produce an output.
 
 ## Data Flow
 
-Sem dúvida este é grupo de estilos no qual se enquadra melhor, existe um input que é processado gerando um output. Input é problema o output é o solução.
-Aqui pode ser considerado _**Batch Sequential**_ ou _**Pipes and Filters**_. Batch Sequential não pode ser, porque o software permite ser interrompido gerando um output (menos valioso) e também precisa de testar as várias heurísticas logo necessita de voltar atrás para tentar encontrar o melhor resultado. Concluindo, é o estilo é **_Pipes and Filters_**.
-
-# Outros Sub-Estilos
-* Object-Oriented (limitação tecnológica JAVA)
-* Repository (em _run-time_)
-* Event System (presença de uma interface gráfica)
-* Interpeter (sendo esta mais notória, podendo até ser confundida com o estilo principal)
+With no doubt that this is the group that our application fits better. There is an input and is processed, which produce an output. The is two style to be considered, **Batch Sequential** and **Pipes and Filters**. It cannot be the first one because the software can be paused or stopped and output the best solution so far. Due to fitting process, the new score is obtained through the processed data of the last best score. There is an internal flow cycle that is controlled by the heuristics of the program. In conclusion, the style that better fits our application is **Pipes and Filters**.
