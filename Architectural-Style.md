@@ -24,7 +24,6 @@ Neste grupo existem _**Rule-Based System**_ e _**Interperter**_. Rule Base Syste
 
 ![Interpeter](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Interpeter.png) 
 
-TBD - Dúvidas
 Os inputs correspondem às configurações sobre o algoritmo. A "Data" corresponde a cada score do sistema. O programa a ser interpretado corresponde ao ficheiro XML ou JSON que contem os dados do problema a ser resolvido. O "Internal state" está responsavel por indicar quando é que um melhor "score" ´w atingido. E o "Interpretaton Engine" é que faz os calculos do Score. Os parametros de entrada do novo score são os resultados do antigo score.
 
 
