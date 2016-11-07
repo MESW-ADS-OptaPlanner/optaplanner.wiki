@@ -10,7 +10,7 @@ In **Data-Center** or **Shared Memory** styles we can distinguish two types: **R
 
 ### Call and Return
 
-The **_OptaPlanner_** process data and returns the output, it can be considered call and return in a high level but internally the process has no main program but several stages and can pass the same stage several times. For the same reason, cannot be considered **Main Program/Subroutines**. The different layers of application can or not be connected to other layers but is not a well-formed structure like the **Layer** implies. (Tirei aqui a parte da base de dados. Pq existem N-tiers sem base de dados.)
+**_The **_OptaPlanner_** process data and returns the output, it can be considered call and return in a high level but internally the process has no main program but several stages and can pass the same stage several times. For the same reason, cannot be considered **Main Program/Subroutines**. The different layers of application can or not be connected to other layers but is not a well-formed structure like the **Layer** implies. (Tirei aqui a parte da base de dados. Pq existem N-tiers sem base de dados.)_** REVER
 
 ### Independent Components
 
