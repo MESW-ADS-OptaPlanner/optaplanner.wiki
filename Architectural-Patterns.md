@@ -67,7 +67,7 @@ Naked Objects is commonly contrasted with the model–view–controller pattern.
 
 ## Proof that is being used in OptaPlanner##
 Though the Naked Object pattern is more associated to MVC styles, the OptaPlanner is structured in a way that the user can define its business logic no matter what is. The user just needs to follow the program instructions in order to incorporate its business logic in the program. Instead of the GUI layer automatically adapting to the business logic, it is the solving processes that are automatically adapted. 
-OptaPlanner is very agil and can resolve problems such as:
+OptaPlanner is very agile and can resolve problems such as:
 
         Employee shift rostering: timetabling nurses, repairmen, ...
         Agenda scheduling: scheduling meetings, appointments, maintenance jobs, advertisements, ...
