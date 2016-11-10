@@ -74,3 +74,12 @@
         `public void afterEntityAdded(ScoreDirector scoreDirector, TestdataExtendedShadowedParentEntity entity) {`
             `updateShadow(scoreDirector, entity);`
         `}`
+
+# Other patterns
+
+* Timeslot Pattern: Assign to a Fixed-Length Timeslot
+* TimeGrain Pattern: Assign to a Starting TimeGrain
+* Chained Through Time Pattern: Assign in a Chain that Determines Starting Time
+
+ref:
+https://docs.optaplanner.org/6.5.0.Final/optaplanner-docs/html_single/index.html#designPatterns
