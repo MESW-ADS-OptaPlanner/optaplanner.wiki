@@ -2,12 +2,12 @@ This project is inserted in the curricular unit "Software Architecture and Desig
 
 Group Members:
 
-Rolando Azevedo
+Rolando Azevedo up2016
 
-Paulo Barbosa
+Paulo Barbosa up2016
 
-José Gomes
+José Gomes up2016
 
-José Esteves
+José Esteves up2016
 
-Duarte Gomes
+Duarte Gomes up201608843
