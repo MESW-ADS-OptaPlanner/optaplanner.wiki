@@ -1,9 +1,9 @@
 ## Explanation 
-Optaplanner is used to solve planning problems, and to these problems we call them NP-hard problems. They had this name because implies that the time required to solve these problems using any currently known algorithm increases very quickly as the size of the problem grows (e.g. adding a destination to a vehicle routing problem, adding a shift to an employee rostering problem). This is one of the principal unsolved problems in computer science today.
+Optaplanner is used to solve planning problems or NP-hard problems. They had this name because implies that the time required to solve these problems using any currently known algorithm increases very quickly as the size of the problem grows (e.g. adding a destination to a vehicle routing problem, adding a shift to an employee rostering problem). This is one of the principal unsolved problems in computer science today.
 
- As it is impossible to solve these problems, or find the best solution to these problems, in a limited timespan when scaling out, Business Resource Planner uses a set of sophisticated optimization heuristics and meta-heuristics (like Tabu Search, Simulated Annealing and Late Acceptance) to find an optimal solution to these problems.
+ As it is impossible to solve these problems, or find the best solution to these problems, in a limited timespan when scaling out, Business Resource Planner uses a set of sophisticated optimization heuristics and meta-heuristics to find an optimal solution to these problems.
 
- As said, every organization has these kind of scheduling problems, and there is a lot to gain from optimizing these problems. In the remainder of this post we will walk you through several steps to get you started with Business Resource Planner/OptaPlanner to find an optimal solution to your business problem and start increasing productivity, reducing costs and increasing customer satisfaction.
+ As said, every organization has these kind of scheduling problems, and there is a lot to gain from optimizing these problems like start increasing productivity, reducing costs and increasing customer satisfaction.
 
 **Usually, a planning problem has at least 2 levels of constraints:**
 * A (negative) hard constraint must not be broken. For example: 1 teacher cannot teach 2 different lessons at the same time.
