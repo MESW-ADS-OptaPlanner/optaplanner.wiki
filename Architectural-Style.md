@@ -9,7 +9,9 @@ In **Data-Center** or **Shared Memory** styles we can distinguish two types: **R
 
 ### Call and Return
 
-The **OptaPlanner** process data and returns the output. With that it can not be considered **_Call and Return_**. Why? It can not be understood as hierarchy (**Main-program-and-subroutine**) , it can not be understood as **Layer** because it has a simple complexity of business and ...
+The **OptaPlanner** process data and returns the output. With that it can not be considered **Call and Return**. Why?
+*It can not be understood as hierarchy (**Main-program-and-subroutine**)
+* It can not be understood as **Layer** because it has a simple complexity of business and the same reason can be used for **Object Oriented**.
 
 ### Independent Components
 
