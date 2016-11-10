@@ -16,6 +16,7 @@ Solving a planning problem with Planner consists out of 5 steps:
 A solver configuration can also be configured with the SolverConfig API. This is especially useful to change some values dynamically at runtime. For example, to change the running time based on user input, before building the Solver:
 
 **Example:**
+
  SolverFactory solverFactory = SolverFactory.createFromXmlResource(
 
   "org/optaplanner/examples/nqueens/solver/nqueensSolverConfig.xml");
@@ -29,7 +30,6 @@ A solver configuration can also be configured with the SolverConfig API. This is
 
 
         Solver solver = solverFactory.buildSolver();
-
 
 Every element in the solver configuration XML is available as a *Config class or a property on a:
 
