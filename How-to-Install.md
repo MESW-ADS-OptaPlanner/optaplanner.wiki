@@ -18,7 +18,7 @@
 
 
 
-**## Run the examples in an IDE **
+ ## **Run the examples in an IDE **
 
 Optaplanner have the capability of being configured in a familiar IDE like IntelliJ, Eclipse, and NetBeans, in a few steps you can run this program in environment that you are more comfortable with.
 
