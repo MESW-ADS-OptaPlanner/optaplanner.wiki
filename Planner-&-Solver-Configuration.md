@@ -19,7 +19,8 @@ A solver configuration can also be configured with the SolverConfig API. This is
 
  SolverFactory solverFactory = SolverFactory.createFromXmlResource(
 
-  "org/optaplanner/examples/nqueens/solver/nqueensSolverConfig.xml");
+                "org/optaplanner/examples/nqueens/solver/nqueensSolverConfig.xml");
+
 
     SolverConfig solverConfig = solverFactory.getSolverConfig();
 
