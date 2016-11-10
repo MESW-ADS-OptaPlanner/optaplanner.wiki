@@ -21,7 +21,6 @@ A solver configuration can also be configured with the SolverConfig API. This is
 
   "org/optaplanner/examples/nqueens/solver/nqueensSolverConfig.xml");
 
-
     SolverConfig solverConfig = solverFactory.getSolverConfig();
 
         TerminationConfig terminationConfig = solverConfig.getTerminationConfig();
