@@ -20,3 +20,9 @@ Some of the common use cases where OptaPlanner can be used are:
 • **Bin Packing:**  pack objects of different volumes into a finite number of bins or containers in a way that minimizes the number of bins used;
 
 
+
+
+
+
+
+
