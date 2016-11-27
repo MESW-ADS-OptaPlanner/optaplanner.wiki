@@ -2,7 +2,7 @@
 The following architectural patterns were considered and analysed:
 
 _____________________________________________________
-SOA,
+_SOA,
 Client-server,
 MVP, 
 MVVM, 
@@ -31,18 +31,18 @@ Mock object ,
 Null object, 
 Object pool, 
 Servant ,
-Twin Type tunnel.
+Twin Type tunnel._
 
 ref: https://en.wikipedia.org/wiki/Architectural_pattern
 _________________________________________________________
 
-**After the analysis of those architectural patterns the group considers that the OptaPlanner program is using the following patterns:**
+**After the analysis of those architectural patterns the group considers that the OptaPlanner software architecture has similarities. less or more, with the following patterns:**
 
 #Inversion of control (IoC)#
 ##Description##
-It is a design principle in which custom-written portions of a computer program receive the flow of control from a generic **framework**. A software architecture with this design inverts control as compared to traditional procedural programming: in traditional programming, the custom code that expresses the purpose of the program calls into **reusable** libraries to take care of generic tasks, but **with inversion of control, it is the framework that calls into the custom, or task-specific, code.**
+_It is a design principle in which custom-written portions of a computer program receive the flow of control from a generic **framework**. A software architecture with this design inverts control as compared to traditional procedural programming: in traditional programming, the custom code that expresses the purpose of the program calls into **reusable** libraries to take care of generic tasks, but **with inversion of control, it is the framework that calls into the custom, or task-specific, code.**
 
-Inversion of control is used to increase modularity of the program and make it extensible.
+Inversion of control is used to increase modularity of the program and make it extensible._
 https://en.wikipedia.org/wiki/Inversion_of_control
 
 _Dependecy Injection Frameworks are designed to make use of DI and can define interfaces (or Annotations in Java) to make it easy to pass in implementations._
@@ -97,9 +97,30 @@ underlying system into an interpreter or virtual machine whose run-time behavior
 the particular instantiation of the defined model. **Changing this “model description” results on
 the system following a different business domain model**. Whenever we apply these techniques
 to object-oriented design and principles, we usually converge to an architectural style known as
-the **Adaptive Object-Model**._  
+the **Adaptive Object-Model**.      
+**The AOM interprets the underlying system definition during runtime.**_   
 ref: https://repositorio-aberto.up.pt/bitstream/10216/63275/1/000151925.pdf - Professor Hugo Thesis.
 
 ## Proof that is being used in OptaPlanner##
 Although Optaplanner has a an adaptive/flexible model domain logic, it is not possible to change it in a run-time mode.
 That said, we can say that Optaplanner architecture has only similarities with this pattern.
+
+# Type Square #
+Type Object and Property patterns, in conjunction, result in what is known as the Type Square pattern — the very structural core of a AOM.  
+Type Object Pattern: In the context of object-oriented programming and analysis, the type of every object is defined
+as a class, and its instance as an object which conforms to its class.  
+Property Pattern: Using this pattern, the several attributes of the domain’s entities become instances of Property
+Types, and their particular values instances of Property. Again, this technique solves the problem of adding (or removing) more information to existing entities beyond those originally designed, without touching the source-code.  
+ref: https://repositorio-aberto.up.pt/bitstream/10216/63275/1/000151925.pdf - Professor Hugo Thesis.
+## Proof that is being used in OptaPlanner##
+Since Optaplanner has a an adaptive/flexible model domain logic and the construction of its domain logic business is based on the use of annotations like @PlanningEntity, @Solver, we can say that Optaplanner architecture has many similarities with the Type Square pattern.
+
+# Plugin # 
+##Description##
+_Separated Interface (476) is often used when application code runs in multiple runtime environments, each requiring different implementations of particular behavior. Most developers supply the correct implementation by writing a fac-tory method. Suppose you define your primary key generator with a Separated Interface (476) so that you can use a simple in-memory counter for unit testing but a database-managed sequence for production. Your factory method will most likely contain a conditional statement that looks at a local environment variable, determines if the system is in test mode, and returns the correct key generator. Once you have a few factories you have a mess on your hands. Establishing a new deployment configuration - say "execute unit tests against in-memory database without transaction control" or "execute in production mode against DB2 database with full transaction control" - requires editing conditional statements in a number of factories, rebuilding, and redeploying. Configuration shouldn't be scattered throughout your application, nor should it require a rebuild or redeployment. Plugin solves both problems by providing centralized, runtime configuration._  
+ref: http://www.martinfowler.com/eaaCatalog/plugin.html - by Martin Fowler.  
+
+## Proof that is being used in OptaPlanner##
+OptaPlanner has a set of default algorithms like First Fit and Tabu Search, that after the definition of the model by the user, will be used to solve and get the better solution. However since its is an open-source code the creator of the optaplanner decided to allow the addition of custom-user defined algorithms:  
+_"Between phases or before the first phase, you might want to run a custom optmization algorithm to initialize the Solution or to take some low hanging fruit to get a better score quickly. Yet you’ll still want to reuse the score calculation. For example, to implement a custom Construction Heuristic without implementing an entire Phase."_ 
+ref: http://docs.jboss.org/optaplanner/release/latest/optaplanner-docs/html_single/index.html#customSolverPhase by OptaPlanner Team
