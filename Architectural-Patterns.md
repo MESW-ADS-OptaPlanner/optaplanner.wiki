@@ -88,3 +88,18 @@ OptaPlanner is very agile and can resolve problems such as:
         Sport scheduling: planning football leagues, baseball leagues, ...
         Financial optimization: investment portfolio optimization, risk spreading, ...
 
+# Adaptive Object Modeling#
+##Description##
+_In search for **flexibility and run-time adaptability**, many developers had systematically applied
+code and design reuse of particular domains, effectively constructing higher-level representations
+(or abstractions). This strategy gradually transforms some components of the
+underlying system into an interpreter or virtual machine whose run-time behavior is defined by
+the particular instantiation of the defined model. **Changing this “model description” results on
+the system following a different business domain model**. Whenever we apply these techniques
+to object-oriented design and principles, we usually converge to an architectural style known as
+the **Adaptive Object-Model**._  
+ref: https://repositorio-aberto.up.pt/bitstream/10216/63275/1/000151925.pdf - Professor Hugo Thesis.
+
+## Proof that is being used in OptaPlanner##
+Although Optaplanner has a an adaptive/flexible model domain logic, it is not possible to change it in a run-time mode.
+That said, we can say that Optaplanner architecture has only similarities with this pattern.
