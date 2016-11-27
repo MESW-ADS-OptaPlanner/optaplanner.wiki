@@ -1,4 +1,8 @@
 # Template Method
+
+Diagram            		   |  Implementation
+:-------------------------:|:-------------------------:
+![](https://sourcemaking.com/files/v2/content/patterns/Template_Method.svg)  |  ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/4a6b9bfa7d98c500f98d93fe3b35c25518da9ea0/Imagens/Design%20Patterns/Template%20Method.PNG?raw=true)
         `Interface EasyScoreCalculator from which the method calculateScore will be implemented by the user.`
         
         `public interface EasyScoreCalculator<Solution_> {`
@@ -16,6 +20,9 @@
         `}`
 
 # Factory
+Diagram            		   |  Implementation
+:-------------------------:|:-------------------------:
+![](https://sourcemaking.com/files/v2/content/patterns/Factory_Method.svg)  |  ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/dae833d8b37c9a3fa303725b9ea6595d500dd406/Imagens/Design%20Patterns/Factory.PNG?raw=true)
         `Class ValueRangeFactory`
 
          `/**`
@@ -36,7 +43,11 @@
                 `return new IntValueRange(from, to);`
             `}`
 
+
 # Abstract Factory
+Diagram            		   |  Implementation
+:-------------------------:|:-------------------------:
+![](https://sourcemaking.com/files/v2/content/patterns/Abstract_Factory.svg)  |  ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/1f71014390a185c57fbceb0ac5045819d3f66126/Imagens/Design%20Patterns/AbstractFactory.PNG?raw=true)
         `public abstract class SolverFactory<Solution_> {`
 
             `// ************************************************************************`
@@ -57,6 +68,9 @@
            `}`
 
 # Iterator
+Diagram            		   |  Implementation
+:-------------------------:|:-------------------------:
+![](http://www.dofactory.com/images/diagrams/net/iterator.gif)  |  ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/4f3066ee2b4f149e65bf3d22757e4cdd06fdc3f0/Imagens/Design%20Patterns/Iterator.PNG?raw=true)
         `public abstract class ValueRangeIterator<S> implements Iterator<S> {`
 
             `@Override`
@@ -67,7 +81,9 @@
         `}`
     
 # Observer
-
+Diagram            		   |  Implementation
+:-------------------------:|:-------------------------:
+![](https://sourcemaking.com/files/v2/content/patterns/Observer.svg)  |  ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/22fe8d3836d3536ce589e69eaf9ab197c6a8495d/Imagens/Design%20Patterns/Observer.PNG?raw=true)
     `public static class SecondShadowUpdatingVariableListener extends VariableListenerAdapter<TestdataExtendedShadowedParentEntity> {`
 
         `@Override`
