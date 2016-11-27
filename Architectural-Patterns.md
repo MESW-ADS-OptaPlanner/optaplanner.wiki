@@ -40,9 +40,8 @@ _________________________________________________________
 
 #Inversion of control (IoC)#
 ##Description##
-_It is a design principle in which custom-written portions of a computer program receive the flow of control from a generic **framework**. A software architecture with this design inverts control as compared to traditional procedural programming: in traditional programming, the custom code that expresses the purpose of the program calls into **reusable** libraries to take care of generic tasks, but **with inversion of control, it is the framework that calls into the custom, or task-specific, code.**
-
-Inversion of control is used to increase modularity of the program and make it extensible._
+_It is a design principle in which custom-written portions of a computer program receive the flow of control from a generic **framework**. A software architecture with this design inverts control as compared to traditional procedural programming: in traditional programming, the custom code that expresses the purpose of the program calls into **reusable** libraries to take care of generic tasks, but **with inversion of control, it is the framework that calls into the custom, or task-specific, code._  
+_Inversion of control is used to increase modularity of the program and make it extensible._
 https://en.wikipedia.org/wiki/Inversion_of_control
 
 _Dependecy Injection Frameworks are designed to make use of DI and can define interfaces (or Annotations in Java) to make it easy to pass in implementations._
