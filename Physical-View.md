@@ -12,6 +12,7 @@ OptaPlanner is compatible with standard Java or even Enterprise Java (enterprise
 ![OptaPlanner Compatibility View](https://www.optaplanner.org/landingPage/compatibility.png)
 
 ## Overall there are 2 deployment modes that the user can choose from:##
+![deployment modes uml diagram](https://raw.githubusercontent.com/MESW-ADS-OptaPlanner/Resources/master/deployment%20modes.png)
 ###As an desktop application###
 ![Desktop App - Example](https://raw.githubusercontent.com/MESW-ADS-OptaPlanner/Resources/master/desktopapp.png)
 
