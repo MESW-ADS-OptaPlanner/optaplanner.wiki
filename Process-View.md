@@ -7,7 +7,7 @@ As a result of the complexity of the system, the true representation of the syst
 Although the project is mainly divided in two parts, application and api, the process diagrams are the same.
 
 ## Activity Diagram ##
-![Activity](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/f003294615cb1178ee9cfda9487f62d3ee130e67/Pro%20View/Activity.PNG?raw=true)
+![Activity](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/8538c1cbccbbed2048dd43542bce692b7f5bd3d1/Pro%20View/Activity.PNG)
 ## Sequence Diagram ##
 ![Sequence](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/f003294615cb1178ee9cfda9487f62d3ee130e67/Pro%20View/Sequence.PNG?raw=true)
 
