@@ -9,7 +9,10 @@ Some constraint need to be considered such as :.
 * A vehicule must stay at the customer the lenght of the service duration.
 * A vehicule may arrive before customer´s ready time but must wait until the ready time before servicing.
 * A vehicule must arrive on time before customer´s due time.
-* The total driven distance off all vehicules must me minimized to reduce fuel consumption.
+* The total driven distance off all vehicules must me minimized to reduce fuel consumption.<br/>
+
+### The domain model can be representes as:
+![VehiculeRouting](https://github.com/scoobie/My_images/blob/master/Drawing1.jpg)
 
 
 
