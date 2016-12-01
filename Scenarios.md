@@ -12,7 +12,18 @@ Some constraint need to be considered such as :.
 * The total driven distance off all vehicules must me minimized to reduce fuel consumption.<br/>
 
 ### The domain model can be representes as:
-![VehiculeRouting](https://github.com/scoobie/My_images/blob/master/Drawing1.jpg)
+![VehiculeRouting](https://github.com/scoobie/My_images/blob/master/Drawing1.jpg)<br/>
+The application is supported by the core modules of Optaplanner : 
+* @PlanningSolution
+* @PlanningVariable
+* @PlanningEntity<br/>
+The application implements the classes StandVehicule,Vehicule,Depot and Location.<br/>
 
+The domain model uses shadows variables such as: 
+* arrivalTime
+* departureTime
+* nextCustomer
+* vehicule<br/>
+The use of shadows variables allows to express its constraint more naturally because arrivalTime and departureTime are directly available on the domain model.<br/>
 
 
