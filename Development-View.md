@@ -13,7 +13,7 @@ Optaplanner is divided in 3 main components:
 
 ## Component Diagram
 
-![API CD](https://raw.githubusercontent.com/MESW-ADS-OptaPlanner/Resources/2897e8eee8be68c5058d63d51b53a6bcc62eed77/Dev%20View/Component%20Diagram%20-%20API.png)
+![API CD](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Dev%20View/Component%20Diagram%20-%20API.png)
 
 # Config
 * Maps solver config XML.
