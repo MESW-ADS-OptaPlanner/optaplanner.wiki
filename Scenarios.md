@@ -1,7 +1,7 @@
 # Vehicle Routing Scenario
 ## Description:
 Using a fleet of vehicules, a freight company wants to pick up all the goods from their costumers and bring them to the depot. <br/>
-The company is located and lisbon and the distances by road to the different costumers can be shown by a graph<br/>
+The company is located and lisbon and the distances by road to the different costumers and from one customer to another  can be represented by a graph<br/>
 ![Distances to Customers](https://github.com/scoobie/My_images/blob/master/distancias.gif)<br/>
 Some constraint need to be considered such as :.
 * A lory cannot carry more than its capacity.
