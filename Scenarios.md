@@ -26,4 +26,13 @@ The domain model uses shadows variables such as:
 * vehicule<br/>
 The use of shadows variables allows to express its constraint more naturally because arrivalTime and departureTime are directly available on the domain model.<br/>
 
+# Cloud Balancing Scenerio
+A company owns a number of cloud computers and needs to run a number of processes on those computers.<br/>
+Each process needs to be assigned to a cpmputer following the following constraints: 
+### hard Constraints: <br />
+* The CPU power of a computer must be at least the sum of the CPU power required by the processes assigned to a computer.
+* The RAM memory of a computer must be at least the sum of the RAM memory required by the processes assigned to that computer.
+* The Network Bandwidth of a computer must be at least the sum of the Network Bandwidth required by the processes assigned to that computer.
 
+### Soft Constraints
+* Each computer that has one or more processes assigned incurs maintenance costs. Mimimize the total maintenance cost.
