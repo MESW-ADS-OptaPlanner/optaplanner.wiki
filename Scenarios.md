@@ -39,3 +39,12 @@ Each process needs to be assigned to a cpmputer following the following constrai
 
 ## Implementation UML Class Diagram.
 ![CPU](https://github.com/scoobie/My_images/blob/master/CPU.png)<br/>
+The algorith used for this problem is the First Fit Decreasing algorith , which assigns the bigger processes first and assigns the smaller processes to the remaining space.<br/>
+* The Class Computer represents a computer with a certain Hardware (CPU Power, RAM Memory,Network Bandwidth)
+* The Class Cloud Banlance represents a problem and contains every computer and Process for a certain data set.<br/>
+
+The Planner concepts are annotated and are: 
+* @PlanningEntity: the class process that changes during planning.
+* @PlanningVariable: It´s the property of the planning entity that changes during planning, In our case it´s Computer and Process.
+* @PlanningSolution: The class CloudBalance represents a data set and contains all the planning entities.
+
