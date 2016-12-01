@@ -1,4 +1,13 @@
 # Vehicle Routing Scenario
 ## Description:
-Using a fleet of vehicules, a freight company wants to pick up all the goods from their costumers and bring them to the depot. Each of the vehicules can serve different customers , but has limited capacity.
+Using a fleet of vehicules, a freight company wants to pick up all the goods from their costumers and bring them to the depot. <br/>
+Some constraint need to be considered such as :.
+* A lory cannot carry more than its capacity.
+* Travel from one location to another takes time.
+* A vehicule must stay at the customer the lenght of the service duration.
+* A vehicule may arrive before customer´s ready time but must wait until the ready time before servicing.
+* A vehicule must arrive on time before customer´s due time.
+* The total driven distance off all vehicules must me minimized to reduce fuel consumption.
+* 
+
 
