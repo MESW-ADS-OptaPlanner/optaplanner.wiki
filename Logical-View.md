@@ -16,7 +16,7 @@ Then Configure a Solver loads the problem data set from data layer, write the Do
 Create Solution Class, which is the class to be presented to the user when the best solution is found, using the score, planning entity collection. Implement interface score. 
 
 
-
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Optaplanner%20-%20Logical%20View.jpg)
 
 
 
