@@ -36,3 +36,6 @@ Each process needs to be assigned to a cpmputer following the following constrai
 
 ### Soft Constraints
 * Each computer that has one or more processes assigned incurs maintenance costs. Mimimize the total maintenance cost.
+
+## Implementation UML Class Diagram.
+![CPU](https://github.com/scoobie/My_images/blob/master/CPU.png)<br/>
