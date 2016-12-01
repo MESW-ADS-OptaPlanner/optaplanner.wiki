@@ -29,9 +29,8 @@ Optaplanner is divided in 3 main components:
 * Includes optimization algorithms
 * Performance friendly
 
-## Component Diagram
-
-
+#Important definitions
+* 
 
 **SOURCE: OptaPlanner's official documentation Page: 313.**
 
