@@ -22,13 +22,16 @@ Domain Common
 ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/IMPL_domain_common.org.optaplanner.core.impl.domain.common.png)
 
 Domain Entity Descriptor
+
 https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/IMPL_domain_entity.org.optaplanner.core.impl.domain.entity.descriptor.png
 
 Domain Solution
+
 https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/IMPL_domain_solution.org.optaplanner.core.impl.domain.solution.png
 
 
 Domain Value Range
+
 https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/IMPL_domain_valuerange.org.optaplanner.core.impl.domain.valuerange.png
 
 
