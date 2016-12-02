@@ -29,7 +29,7 @@ Domain Solution
 
 
 Domain Value Range
-![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/IMPL_domain_valuerange.org.optaplanner.core.impl.domain.valuerange.png)
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/Valuerange.org.optaplanner.core.impl.domain.valuerange.png)
 
 
 
