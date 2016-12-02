@@ -26,10 +26,3 @@ Domain Entity Descriptor
 
 Domain Solution
 ![]( https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/IMPL_domain_solution.org.optaplanner.core.impl.domain.solution.png)
-
-
-Domain Value Range
-![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/Valuerange.org.optaplanner.core.impl.domain.valuerange.png)
-
-
-
