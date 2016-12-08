@@ -9,7 +9,7 @@ A logical view is the view as presented to the end user. A logical view is as th
 
 Logical view in Optaplanner folows this process:
 
-We have a user that has a problem to be solved, he enters in contact with solver factory to plan the solver specifying the domain, the score methods and select optimizations algoritms. Then he creates a solver that will find the best solution to his problem showing the best score in a interface.
+We have a user that has a problem to be solved, he builds is solver using solver factory specifying the domain, the score methods and select optimizations algoritms. Then the solver will find the best solution to his problem showing the best score in a interface.
 
 
 Class Diagram
