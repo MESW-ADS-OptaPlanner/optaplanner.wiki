@@ -9,14 +9,11 @@ A logical view is the view as presented to the end user. A logical view is as th
 
 Logical view in Optaplanner folows this process:
 
-Start to Build the Solver file specifying the domain classes, the score method and select optimization algorithms, loads the problem data set from data layer.
-
-Then Configure a Solver loads the problem data set from data layer, write the Domain Classes related to the problem using annotations.  
-
-Create Solution Class, which is the class to be presented to the user when the best solution is found, using the score, planning entity collection. Implement interface score. 
+We have a user that has a problem to be solved, he enters in contact with solver factory to plan the solver specifying the domain, the score methods and select optimizations algoritms. Then he creates a solver that will find the best solution to his problem showing the best score in a interface.
 
 
-![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Optaplanner%20-%20Logical%20View.jpg)
+Class Diagram
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/Optaplanner%20-%20Logical%20View.jpg)
 
 Domain Common
 ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/Common.png)
