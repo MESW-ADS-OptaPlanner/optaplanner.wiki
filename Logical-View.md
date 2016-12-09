@@ -11,6 +11,7 @@ Logical view in Optaplanner folows this process:
 
 We have a user that has a problem to be solved, he builds is solver using solver factory specifying the domain, the score methods and select optimizations algoritms. Then the solver will find the best solution to his problem showing the best score in a interface.
 
+So the user has a problem that have constraints, so he instance the solver factory to build the solver, responsible to solve the problem, the solver has heuristics responsible to find the best score, then he creates the best solution, finding the best score that is shown in score interface.
 
 Class Diagram
 
