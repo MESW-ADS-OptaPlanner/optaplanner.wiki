@@ -13,6 +13,7 @@ We have a user that has a problem to be solved, he builds is solver using solver
 
 
 Class Diagram
+
 ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Class%20Diagrams%20-%20Duarte/Optaplanner%20-%20Logical%20View%20final.jpg)
 
 
