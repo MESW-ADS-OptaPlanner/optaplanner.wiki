@@ -1,3 +1,7 @@
+## Type of Cloud
+
+* [Type of Cloud](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/Type-of-Cloud)
+
 ## PaaS
 
 * [PaaS Why?](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/PaaS---Why%3F)
