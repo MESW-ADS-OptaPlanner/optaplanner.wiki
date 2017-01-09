@@ -19,6 +19,7 @@ In OptaPlanner, with several users using the platform is obvious that some infor
 ### Micro-services, Distributed Application and Stateless
 
 Each heuristic used to solver the problem can be understood as separated component, therefore a microservice. To obtain a better and quick response this services need to be stateless, without having the need to save the state of each connection.
+
 Distributed application is pattern that believes that each functionality of the micro-service is divided into multiple independent components that provide a certain function.
 There are several types of decomposition, however the one used is layer-based decomposition. Which divides the service into separate logical layers. Components are restricted to access components of the same layer or one layer below.
 
