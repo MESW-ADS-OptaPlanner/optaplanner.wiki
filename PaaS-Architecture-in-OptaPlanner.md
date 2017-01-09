@@ -17,6 +17,9 @@ Restricted Data Access Component
 Each heuristic
 Diagrama de cada microservico (heuristica)
 
+## Message Queue
+
+
 ### In general
 #### Tenant-isolated Component
 
