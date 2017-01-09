@@ -12,5 +12,5 @@
 ## References
 
 * [OpenStack Docs: Architecture](http://docs.openstack.org/ops-guide/architecture.html)
-* ![What is the impact of Cloud to the architecture of a solution?](http://blog.xebia.com/what-is-the-impact-of-cloud-to-the-architecture-of-a-solution)
-* ![Cloud Computing Patterns](http://www.cloudcomputingpatterns.org)
+* [What is the impact of Cloud to the architecture of a solution?](http://blog.xebia.com/what-is-the-impact-of-cloud-to-the-architecture-of-a-solution)
+* [Cloud Computing Patterns](http://www.cloudcomputingpatterns.org)
