@@ -20,7 +20,7 @@ Some of the features that PaaS providers has:
 
 ## Examples
 
-* Amazon Web Services
+* Amazon Web Services (AWS) Elastic Beanstalk
 * LongJump
 * Windows Azure
 * IBM Smart Cloud
