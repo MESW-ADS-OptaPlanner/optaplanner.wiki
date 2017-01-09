@@ -4,7 +4,7 @@
 With time-out based delivery you ensure that messages are received successfully by at least one client and the acknowledgment is sent after the message has been successfully been processed and not when it’s has just been received.
 In Optaplanner this pattern can be used on the messages sent between the different micro services.
 
- * ## Tenant isolated  Component<br/>
+* ## Tenant isolated  Component<br/>
 Components on all layers of the application stack are specifically developed to be used by different tenants. Especially, they ensure isolation between tenants by controlling tenant access, processing performance used, and separation of stored data.
 This is true on optaplanner as every client may have different needs and and may not want their data to be shared.
 
