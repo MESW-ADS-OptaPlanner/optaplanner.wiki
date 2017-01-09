@@ -8,9 +8,6 @@ In Optaplanner this pattern can be used on the messages sent between the differe
 Components on all layers of the application stack are specifically developed to be used by different tenants. Especially, they ensure isolation between tenants by controlling tenant access, processing performance used, and separation of stored data.
 This is true on optaplanner as every client may have different needs and and may not want their data to be shared.
 
-* ## Dedicated Component<br/>
-Dedicated application components are provided exclusively for each tenant using the application.
-
 * ## Message mover<br/>
 A Message Mover is used to integrate message queues hosted in different environments by receiving messages from one queue and transferring it to a queue in other environments.
 
