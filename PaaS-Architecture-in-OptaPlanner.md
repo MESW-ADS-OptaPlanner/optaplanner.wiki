@@ -12,7 +12,7 @@
 
 Restricted Data Access Component provide data based on access restrictions imposed on different environments. Basically, the data storage restrictions and access privileges are defined for each element. While, each access to these elements is provided by separate Restricted Data Access Components that interpret the information associated with data elements.
 
-IMAGE
+![Restricted Data Access Component](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/FINAL%20IT/PaaS/Patterns%20Images/restricted_data_access_component_sketch.png)
 
 In OptaPlanner, with several users using the platform is obvious that some information needs to have a carefull attention.
 
@@ -22,7 +22,7 @@ Each heuristic used to solver the problem can be understood as separated compone
 Distributed application is pattern that believes that each functionality of the micro-service is divided into multiple independent components that provide a certain function.
 There are several types of decomposition, however the one used is layer-based decomposition. Which divides the service into separate logical layers. Components are restricted to access components of the same layer or one layer below.
 
-IMAGE
+![Distributed Application](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/FINAL%20IT/PaaS/Patterns%20Images/distributed_application_sketch_1.png)
 
 Note the user interface, in this case, is understood as a simple API. That is divided in two end-points: 
 * One for the PaaS Optaplanner (internal);
@@ -42,7 +42,7 @@ A Message Mover is used to integrate message queues hosted in different environm
 Allows to access to different data sources and coordinates all data manipulation.
 Represented by a DAL.
 
-IMAGE
+![Data Access Component](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/FINAL%20IT/PaaS/Patterns%20Images/data_access_component_sketch.png)
 
 ### In general
 #### Tenant-isolated Component
@@ -61,7 +61,7 @@ Loose Coupling is applied to all the architecture where each component only comm
 
 ## References
 
-**ALL IMAGES ARE FROM: [Cloud Computing Patterns](http://www.cloudcomputingpatterns.org)**
+** ALL IMAGES OF ARCHITECTURAL PATTERNS ARE FROM : [Cloud Computing Patterns](http://www.cloudcomputingpatterns.org)**
 
 * [OpenStack Docs: Architecture](http://docs.openstack.org/ops-guide/architecture.html)
 * [What is the impact of Cloud to the architecture of a solution?](http://blog.xebia.com/what-is-the-impact-of-cloud-to-the-architecture-of-a-solution)
