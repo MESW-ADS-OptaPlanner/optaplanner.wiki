@@ -11,5 +11,5 @@
 ## SaaS
 * [SaaS Why?](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/SaaS-Why%3F)
 * [SaaS Pros and Cons](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/SaaS-Pros-and-Cons)
-* [SaaS in OptaPlanner]()
+* [SaaS in OptaPlanner](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/SaaS-in-OptaPlanner)
 
