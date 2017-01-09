@@ -5,16 +5,26 @@
 
 ## Architeture
 
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Architeture.png)
+
 ## Architeture Patterns
 
 ### Message Queue 
  Provide an asynchronous message system; to prioritize requests.
 
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Message.png)
+
 ### Local Reverse Proxy
  Provide an asynchronous message system; to prioritize requests.
 
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Local%20Reverse.png)
+
 ### Clusters 
  Distribute the processing tasks decreasing processing time.
+
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Clusters.png)
+
+
 
 
 
