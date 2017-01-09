@@ -24,7 +24,7 @@ Diagrama de cada microservico (heuristica)
 ### In general
 #### Tenant-isolated Component
 #### Loose Coupling
-#### 
+#### Log Everything
 
 ## References
 
