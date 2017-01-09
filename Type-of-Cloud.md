@@ -5,7 +5,7 @@ Because: "The story for hybrid PaaS is the same as the story for the hybrid Clou
 
 This model gives the flexibility of building out the internal infrastructure to support development operations 80% of the time (or whatever percentage they choose). And, for those peaks seamlessly deploy to the cloud.
 
-"Since the application developer is only involved in choosing which application is run and not where the application is run, the hybrid solution offers ultimate flexibility." - [The Difference Between Public, Private, or Hybrid PaaS](https://turbonomic.com/blog/on-turbonomic/the-paas-spectrum-public-private-or-hybrid/)
+Since the application developer is only involved in choosing which application is run and not where the application is run, the hybrid solution offers ultimate flexibility." - [The Difference Between Public, Private, or Hybrid PaaS](https://turbonomic.com/blog/on-turbonomic/the-paas-spectrum-public-private-or-hybrid/)
 
 ## References
 * [Type of Cloud](http://www.cloudcomputingpatterns.org/)
