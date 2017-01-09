@@ -5,16 +5,16 @@ SaaS, or Software as a Service, describes any cloud service where consumers are 
 SaaS is often referred to as software-on-demand and utilising it is akin to renting software rather than buying it. With traditional software applications you would purchase the software upfront as a package and then install it onto your computer. The software’s licence may also limit the number of users and/or devices where the software can be deployed. Software as a Service users, however, subscribe to the software rather than purchase it, usually on a monthly basis. Applications are purchased and used online with files saved in the cloud rather than on individual computers.
 
 Examples:
-Salesforce.com
-Microsoft Office 365
-Google Apps
-Amazon Web Services
-Concur
-Zendesk
-DocuSign
-Filing
-Dropbox
-Slack
+* Salesforce.com
+* Microsoft Office 365
+* Google Apps
+* Amazon Web Services
+* Concur
+* Zendesk
+* DocuSign
+* Filing
+* Dropbox
+* Slack
 
 
 ## References:
