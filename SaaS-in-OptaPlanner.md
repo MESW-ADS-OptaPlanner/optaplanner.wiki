@@ -7,4 +7,14 @@
 
 ## Architeture Patterns
 
+### Message Queue 
+ Provide an asynchronous message system; to prioritize requests.
+
+### Local Reverse Proxy
+ Provide an asynchronous message system; to prioritize requests.
+
+### Clusters 
+ Distribute the processing tasks decreasing processing time.
+
+
 
