@@ -12,16 +12,19 @@
 
 Restricted Data Access Component
 
-## Microservices, Distributed Application and Stateless
+### Microservices, Distributed Application and Stateless
 
 Each heuristic
 Diagrama de cada microservico (heuristica)
 
-## Message Queue
+### Message Queue and Timeout-based Message Processor
 
+### Data Access Component and Data Abstractor
 
 ### In general
 #### Tenant-isolated Component
+#### Loose Coupling
+#### 
 
 ## References
 
