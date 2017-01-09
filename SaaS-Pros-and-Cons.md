@@ -1,3 +1,6 @@
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/SAAS.png)
+
+
 Pros:
 * The user doesn’t need to worry about software, infrastructure.
 * No specific knowledge is required  and is fast to use.
