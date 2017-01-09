@@ -3,7 +3,6 @@
 * [PaaS Why?](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/PaaS---Why%3F)
 * [PaaS Pros and Cons](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/PaaS---Pros-and-Cons)
 * [PaaS in OptaPlanner](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/PaaS-Architecture-in-OptaPlanner)
-* [Architectural Patterns in Cloud for PaaS](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/Architectural-Patterns-in-Cloud-for-PaaS)
 
 ## SaaS
 
