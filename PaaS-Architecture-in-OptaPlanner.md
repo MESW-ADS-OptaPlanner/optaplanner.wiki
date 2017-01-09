@@ -8,6 +8,17 @@
 
 ## Architecture Patterns
 
+### Restricted Data Access Component
+
+Restricted Data Access Component
+
+## Microservices, Distributed Application and Stateless
+
+Each heuristic
+Diagrama de cada microservico (heuristica)
+
+### In general
+#### Tenant-isolated Component
 
 ## References
 
