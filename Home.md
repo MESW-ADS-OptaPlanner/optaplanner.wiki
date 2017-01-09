@@ -1,3 +1,6 @@
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Opta_Logo.png)
+
+
 This project is inserted in the curricular unit "Software Architecture and Design" of the Master's Degree in Software Engineering at FEUP. It consists in the reverse engineering of the application "OptaPlanner".
 
 Group Members:
