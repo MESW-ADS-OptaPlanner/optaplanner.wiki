@@ -12,7 +12,7 @@ Using PaaS can have some advantages and disadvantages that are enumerated bellow
 * Some of the configuration steps can be fully automated.
 * Faster time to market.
 * Save cost with associated hardware resources.<br/>
-##Disadvantages:
+## Disadvantages:
 * Need secure communication when you use hybrid environment (On-premise and cloud services).
 * Limited flexibility when compared to IaaS.
 * Difficult to integrate with in-house systems and applications.
