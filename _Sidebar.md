@@ -1,4 +1,5 @@
 ## Optaplanner Overview
+ * [Home](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki)
  * [Analysis](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/Analysis)
  * [How to Install](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/How-to-Install)
  * [Design Patterns](https://github.com/MESW-ADS-OptaPlanner/optaplanner/wiki/Design-Patterns)
