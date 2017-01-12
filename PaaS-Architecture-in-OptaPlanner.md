@@ -68,4 +68,4 @@ Loose Coupling is applied to all the architecture where each component only comm
 * [What is the impact of Cloud to the architecture of a solution?](http://blog.xebia.com/what-is-the-impact-of-cloud-to-the-architecture-of-a-solution)
 * [Cloud Computing Patterns](http://www.cloudcomputingpatterns.org)
 
-## NOTE: THIS PATTERNS CAN ALSO BE APPLIED IN PAAS ARCHITECTURE AND VICE VERSA.
+## NOTE: THIS PATTERNS CAN ALSO BE APPLIED IN SAAS ARCHITECTURE AND VICE VERSA.
