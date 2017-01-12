@@ -5,7 +5,7 @@
 
 ## Architeture
 
-![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Architeture.png)
+![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/FINAL%20IT/SaaS/SaaS%20Arch%20Final.png)
 
 ## Architeture Patterns
 
