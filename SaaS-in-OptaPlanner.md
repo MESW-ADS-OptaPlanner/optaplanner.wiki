@@ -24,7 +24,4 @@
 
 ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Clusters.png)
 
-
-
-
-
+## NOTE: THIS PATTERNS CAN ALSO BE APPLIED IN PAAS ARCHITECTURE AND VICE VERSA.
