@@ -14,8 +14,8 @@
 
 ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Message.png)
 
-### Local Reverse Proxy
- Provide an asynchronous message system; to prioritize requests.
+### Reverse Proxy
+Load Balancing.
 
 ![](https://github.com/MESW-ADS-OptaPlanner/Resources/blob/master/Local%20Reverse.png)
 
